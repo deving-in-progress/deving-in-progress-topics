@@ -1,0 +1,30 @@
+name: Suggest a topic
+description: A topic idea, a struggle or a question about software engineering.
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting something. **This issue is public** and shows your GitHub username, so leave out anything about your employer, clients or colleagues you wouldn't post in the open.
+  - type: input
+    id: kind
+    attributes:
+      label: What is it?
+      description: A topic idea, a struggle or a question.
+      placeholder: Question
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell me more
+      description: What do you want to understand, or what keeps going wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context (optional)
+      description: Stack, team size, experience level, anything that helps.
+    validations:
+      required: false
